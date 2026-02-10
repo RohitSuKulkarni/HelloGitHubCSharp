@@ -10,7 +10,7 @@ namespace HelloGitHubCSharp
     {
         static void Main(string[] args)
         {
-            Console.WriteLine("Hello GitHub from C#! 1");
+            Console.WriteLine("This is Test branch ");
         }
     }
 }
